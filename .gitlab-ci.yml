@@ -1,0 +1,8 @@
+image: texlive/texlive:latest
+
+build:
+  script:
+    - latexmk -pdf -output-directory=build -auxdir=build/aux $(grep -rl '\\documentclass' *.tex | head -1)
+  artifacts:
+    paths:
+      - build/*.pdf

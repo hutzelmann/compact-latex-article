@@ -1,0 +1,46 @@
+\documentclass[usebib,showdate]{compactarticle}
+
+\usepackage[english]{babel}
+
+\title{Compact Article Class}
+\author{Jane Doe}
+\subtitle{\LaTeX\ with Minimal Effort}
+
+\begin{document}
+The \texttt{compactarticle} class is a minimal \LaTeX\ document class for clean, compact writing.
+
+\section{Selected Features}
+
+\subsection{Class Options}
+
+Two boolean flags, both active in this document:
+\begin{itemize}
+    \item \texttt{showdate}: show date in title block
+    \item \texttt{usebib}: enable bibliography; auto-print at end of document
+\end{itemize}
+
+\subsection{To Do Notes}
+
+Flag unfinished work with \verb|\todo{...}|: \todo{Add more content here}
+
+\subsection{Citations}
+
+\citeauthor{Doe24Example} introduce the foundational framework~\cite{Doe24Example}.
+Building on this, \citeauthor{Smith23Method} propose a refined method~\cite{Smith23Method}.
+
+\section{Building the Document}
+
+\subsection{Local Build}
+
+Use \href{https://code.visualstudio.com/}{VS Code} with \href{https://github.com/James-Yu/LaTeX-Workshop}{LaTeX Workshop} for a seamless writing experience.
+
+\subsection{Cloud CI/CD}
+
+This repo is set up with GitHub Actions and GitLab CI to automatically build the PDF on each push.
+Browse your platform for the final PDF artifacts.
+
+\subsection{On Overleaf}
+
+Download this repo as a zip and upload it as a new project to \href{https://www.overleaf.com/}{Overleaf}.
+
+\end{document}

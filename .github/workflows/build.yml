@@ -1,0 +1,17 @@
+name: Build LaTeX
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: latexmk -pdf -output-directory=build -auxdir=build/aux $(grep -rl '\\documentclass' *.tex | head -1)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdf
+          path: build/*.pdf
