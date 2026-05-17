@@ -1,6 +1,6 @@
-# compact-article
+# Compact LaTeX Article
 
-Minimal LaTeX document class for clean, compact writing.
+Minimal LaTeX document class for clean, compact articles with IDE and CI/CD integration.
 
 <kbd>![Preview](preview.png)</kbd>
 
